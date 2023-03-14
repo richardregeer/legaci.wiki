@@ -6,6 +6,13 @@ Game information:
 ## GOG
 [GOG.com](https://www.gog.com/en/game/albion)
 
+## Requirements
+
 Install via Heroic
 
-#  
+# Run
+## Gamemode
+## Desktop mode
+
+## Configure
+
