@@ -1,6 +1,7 @@
 ![](https://cdn.mobygames.com/covers/1151301-albion-windows-front-cover.jpg)
 Game information:
 * https://www.mobygames.com/game/464/albion/
+- https://www.youtube.com/watch?v=LmSVRPyQyW0
 
 # Setup
 ## GOG
