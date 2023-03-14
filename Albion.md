@@ -36,6 +36,10 @@ fi
 cd -
 ```
 
+## Gamemode
+## Desktop mode
+
+## Config
 ```
 [sdl]
 fullscreen = true
@@ -55,9 +59,4 @@ soundfont = ~/.config/dosbox/soundfonts/FluidR3_GM.sf2
 imgmount d game.gog -t iso -fs iso
 ALBION.EXE
 ```
-
-## Gamemode
-## Desktop mode
-
-## Configure
 
