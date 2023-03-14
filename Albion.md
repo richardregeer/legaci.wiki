@@ -4,7 +4,9 @@ Game information:
 
 # Setup
 ## GOG
-[GOG.com](https://www.gog.com/en/game/albion)
+* [GOG.com](https://www.gog.com/en/game/albion)
+* Demo
+* Install script
 
 ## Requirements
 
@@ -36,6 +38,12 @@ fi
 cd -
 ```
 
+| Environment         |      | Comments |
+|---------------------|-----------|------------|
+| Steamdeck Gamemode  |      |        |
+| Steamdeck Desktopmode  |      |         |
+| Linux                 |  |        |
+
 ## Gamemode
 ## Desktop mode
 
@@ -62,5 +70,6 @@ ALBION.EXE
 ```
 
 ### Controller
+
 
 
