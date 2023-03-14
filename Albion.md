@@ -40,6 +40,7 @@ cd -
 ## Desktop mode
 
 ## Config
+### Dosbox
 ```
 [sdl]
 fullscreen = true
@@ -59,4 +60,7 @@ soundfont = ~/.config/dosbox/soundfonts/FluidR3_GM.sf2
 imgmount d game.gog -t iso -fs iso
 ALBION.EXE
 ```
+
+### Controller
+
 
