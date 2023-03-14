@@ -14,25 +14,6 @@ Install via Heroic
 ```bash
 #!/bin/bash
 
-```
-[sdl]
-fullscreen = true
-output = openglnb
-
-[cpu]
-cycles = 70000
-
-[midi]
-mpu401 = intelligent
-mididevice = fluidsynth
-
-[fluidsynth]
-soundfont = ~/.config/dosbox/soundfonts/FluidR3_GM.sf2
-
-[autoexec]
-imgmount d game.gog -t iso -fs iso
-ALBION.EXE
-```
 GAME_PATH=$(dirname "$0")
 
 cd $GAME_PATH
@@ -53,6 +34,26 @@ else
 fi
 
 cd -
+```
+
+```
+[sdl]
+fullscreen = true
+output = openglnb
+
+[cpu]
+cycles = 70000
+
+[midi]
+mpu401 = intelligent
+mididevice = fluidsynth
+
+[fluidsynth]
+soundfont = ~/.config/dosbox/soundfonts/FluidR3_GM.sf2
+
+[autoexec]
+imgmount d game.gog -t iso -fs iso
+ALBION.EXE
 ```
 
 ## Gamemode
