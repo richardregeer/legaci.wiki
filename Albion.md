@@ -11,6 +11,31 @@ Game information:
 Install via Heroic
 
 # Run
+```bash
+#!/bin/bash
+
+GAME_PATH=$(dirname "$0")
+
+cd $GAME_PATH
+
+GAME_PATH=$(dirname "$0")/$1
+COMMAND='-userconf -conf legaci.conf -conf -exit'
+
+if which flatpak ; then
+    if flatpak list | grep io.github.dosbox-staging ; then
+        flatpak run io.github.dosbox-staging $GAME_PATH $COMMAND
+    elif flatpak list | grep com.dosbox_x.DOSBox-X ; then
+        flatpak run com.dosbox_x.DOSBox-X $GAME_PATH $COMMAND
+    elif flatpak list | grep com.dosbox.DOSBox; then
+        flatpak run com.dosbox.DOSBox $GAME_PATH $COMMAND    
+    fi
+else
+    echo 'Unable to start Dosbox, please install dosbox staging from https://flathub.org/apps/details/io.github.dosbox-staging'
+fi
+
+cd -
+```
+
 ## Gamemode
 ## Desktop mode
 
