@@ -8,6 +8,8 @@ Game information:
 * [GOG.com](https://www.gog.com/en/game/albion)
 * Demo
 * Install script
+* Config script
+* Download and install demo
 
 ## Requirements
 
@@ -71,6 +73,9 @@ ALBION.EXE
 ```
 
 ### Controller
+* Template
+* Example
+* Controls from manual
 
 
 
