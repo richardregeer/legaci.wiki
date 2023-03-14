@@ -1,4 +1,0 @@
-# Steamdeck
-* Setup
-# Games
-## Doom
